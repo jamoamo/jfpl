@@ -44,4 +44,7 @@ interface IFPLClient
 
 	JsonEntryGameweek getEntryGameweek(int entity, int event)
 			  throws XClientException;
+
+	JsonLiveGameweek getLiveGameweek(int event)
+			  throws XClientException;
 }
